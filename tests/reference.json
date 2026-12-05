@@ -1,0 +1,36 @@
+{
+  "metrics": {
+    "Items tested": 45,
+    "Exceptions": 3,
+    "Issues over 30 days": 1
+  },
+  "rows": [
+    {
+      "control": "C03",
+      "owner": "Ops",
+      "tested": 10,
+      "exceptions": 1,
+      "exception_pct": 10.0,
+      "age_days": 37,
+      "evidence": "WP-03"
+    },
+    {
+      "control": "C01",
+      "owner": "Finance",
+      "tested": 20,
+      "exceptions": 2,
+      "exception_pct": 10.0,
+      "age_days": 24,
+      "evidence": "WP-01"
+    },
+    {
+      "control": "C02",
+      "owner": "IT",
+      "tested": 15,
+      "exceptions": 0,
+      "exception_pct": 0.0,
+      "age_days": 0,
+      "evidence": "WP-02"
+    }
+  ]
+}

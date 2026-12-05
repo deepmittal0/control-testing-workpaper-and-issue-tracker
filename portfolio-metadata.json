@@ -1,0 +1,14 @@
+{
+  "description": "Summarizes control-test samples, counts exceptions and compares failure rates across controls.",
+  "topics": [
+    "internal-controls",
+    "audit",
+    "workpapers",
+    "issue-tracking",
+    "python",
+    "sql",
+    "portfolio-project"
+  ],
+  "social_preview": "assets/social-preview.png",
+  "source_revision": "4d140112287928cf0377e745e3d0ec2fa519d3e5"
+}
